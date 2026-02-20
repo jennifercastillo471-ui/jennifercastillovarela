@@ -12,6 +12,12 @@ export default function Home() {
 
       <main>
         <Header title="Welcome to my app!" />
+        <img
+          src="/jennifercastillo.png"
+          alt="Jennifer Castillo"
+          width={500}
+          height={500}
+        />
         <p className="description">
           Get started by editing <code>pages/index.js</code>
         </p>
